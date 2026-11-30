@@ -69,13 +69,19 @@
   "bernalier-mini-bernese-mountain-dog-breeders",
   "bernalier-mini-bernese-mountain-dog-full-grown-size",
   "bernalier-mini-bernese-mountain-dog-lifespan",
-  "bernalier-small-bernese-mountain-dog"
+  "bernalier-small-bernese-mountain-dog",
+  "bernalier-toy-bernese-mountain-dog",
+  "bernalier-teacup-bernese-mountain-dog",
+  "bernalier-puppy-price-newark-new-jersey",
+  "bernalier-puppy-price-birmingham-alabama"
  ],
  "owned_keywords": {
-  "price: puppy price": "bernalier-puppy-price-alabama",
+  "price: puppy price": "bernalier-puppy-price-birmingham-alabama",
   "breeders: mini bernese mountain dog breeders": "bernalier-mini-bernese-mountain-dog-breeders",
   "size: mini bernese mountain dog full grown size": "bernalier-mini-bernese-mountain-dog-full-grown-size",
   "lifespan: mini bernese mountain dog lifespan": "bernalier-mini-bernese-mountain-dog-lifespan",
-  "variant: small bernese mountain dog": "bernalier-small-bernese-mountain-dog"
+  "variant: small bernese mountain dog": "bernalier-small-bernese-mountain-dog",
+  "variant: toy bernese mountain dog": "bernalier-toy-bernese-mountain-dog",
+  "variant: teacup bernese mountain dog": "bernalier-teacup-bernese-mountain-dog"
  }
 }
