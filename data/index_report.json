@@ -1,13 +1,69 @@
 {
-  "checked": "2026-11-25T18:08:33.563993Z",
-  "published": 61,
-  "indexed": 55,
+  "checked": "2026-12-03T09:20:56.508709Z",
+  "published": 69,
+  "indexed": 67,
   "pages": [
+    {
+      "url": "https://www.bernalierpups.com/guide/bernalier-puppy-price-birmingham-alabama/",
+      "verdict": "PASS",
+      "state": "Submitted and indexed",
+      "lastCrawl": "2026-12-01T03:22:03Z",
+      "canonical": "https://www.bernalierpups.com/guide/bernalier-puppy-price-birmingham-alabama/"
+    },
+    {
+      "url": "https://www.bernalierpups.com/guide/bernalier-puppy-price-newark-new-jersey/",
+      "verdict": "PASS",
+      "state": "Submitted and indexed",
+      "lastCrawl": "2026-11-30T22:44:09Z",
+      "canonical": "https://www.bernalierpups.com/guide/bernalier-puppy-price-newark-new-jersey/"
+    },
+    {
+      "url": "https://www.bernalierpups.com/guide/bernalier-teacup-bernese-mountain-dog/",
+      "verdict": "PASS",
+      "state": "Submitted and indexed",
+      "lastCrawl": "2026-12-01T03:09:54Z",
+      "canonical": "https://www.bernalierpups.com/guide/bernalier-teacup-bernese-mountain-dog/"
+    },
+    {
+      "url": "https://www.bernalierpups.com/guide/bernalier-toy-bernese-mountain-dog/",
+      "verdict": "PASS",
+      "state": "Submitted and indexed",
+      "lastCrawl": "2026-12-01T04:09:01Z",
+      "canonical": "https://www.bernalierpups.com/guide/bernalier-toy-bernese-mountain-dog/"
+    },
+    {
+      "url": "https://www.bernalierpups.com/guide/bernalier-small-bernese-mountain-dog/",
+      "verdict": "PASS",
+      "state": "Submitted and indexed",
+      "lastCrawl": "2026-11-28T14:50:27Z",
+      "canonical": "https://www.bernalierpups.com/guide/bernalier-small-bernese-mountain-dog/"
+    },
+    {
+      "url": "https://www.bernalierpups.com/guide/bernalier-mini-bernese-mountain-dog-lifespan/",
+      "verdict": "PASS",
+      "state": "Submitted and indexed",
+      "lastCrawl": "2026-11-28T14:51:24Z",
+      "canonical": "https://www.bernalierpups.com/guide/bernalier-mini-bernese-mountain-dog-lifespan/"
+    },
+    {
+      "url": "https://www.bernalierpups.com/guide/bernalier-mini-bernese-mountain-dog-full-grown-size/",
+      "verdict": "PASS",
+      "state": "Submitted and indexed",
+      "lastCrawl": "2026-11-28T14:51:42Z",
+      "canonical": "https://www.bernalierpups.com/guide/bernalier-mini-bernese-mountain-dog-full-grown-size/"
+    },
+    {
+      "url": "https://www.bernalierpups.com/guide/bernalier-mini-bernese-mountain-dog-breeders/",
+      "verdict": "PASS",
+      "state": "Submitted and indexed",
+      "lastCrawl": "2026-11-28T14:51:17Z",
+      "canonical": "https://www.bernalierpups.com/guide/bernalier-mini-bernese-mountain-dog-breeders/"
+    },
     {
       "url": "https://www.bernalierpups.com/guide/bernalier-puppy-price-alabama/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-11-24T06:32:28Z",
+      "lastCrawl": "2026-11-28T14:49:54Z",
       "canonical": "https://www.bernalierpups.com/guide/bernalier-puppy-price-alabama/"
     },
     {
@@ -21,49 +77,49 @@
       "url": "https://www.bernalierpups.com/guide/bernalier-puppy-price-new-jersey/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-11-24T08:37:29Z",
+      "lastCrawl": "2026-11-28T14:50:06Z",
       "canonical": "https://www.bernalierpups.com/guide/bernalier-puppy-price-new-jersey/"
     },
     {
       "url": "https://www.bernalierpups.com/guide/bernalier-puppy-price-spokane-washington/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-11-24T09:02:27Z",
+      "lastCrawl": "2026-11-28T14:50:57Z",
       "canonical": "https://www.bernalierpups.com/guide/bernalier-puppy-price-spokane-washington/"
     },
     {
       "url": "https://www.bernalierpups.com/guide/bernalier-puppy-price-boston-massachusetts/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-11-21T19:08:20Z",
+      "lastCrawl": "2026-11-28T14:51:11Z",
       "canonical": "https://www.bernalierpups.com/guide/bernalier-puppy-price-boston-massachusetts/"
     },
     {
       "url": "https://www.bernalierpups.com/guide/bernalier-puppy-price-massachusetts/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-11-20T06:35:20Z",
+      "lastCrawl": "2026-11-28T14:50:25Z",
       "canonical": "https://www.bernalierpups.com/guide/bernalier-puppy-price-massachusetts/"
     },
     {
       "url": "https://www.bernalierpups.com/guide/bernalier-puppy-price-seattle-washington/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-11-20T02:08:10Z",
+      "lastCrawl": "2026-11-28T14:50:59Z",
       "canonical": "https://www.bernalierpups.com/guide/bernalier-puppy-price-seattle-washington/"
     },
     {
       "url": "https://www.bernalierpups.com/guide/bernalier-puppy-price-washington/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-11-20T04:29:31Z",
+      "lastCrawl": "2026-11-28T14:50:05Z",
       "canonical": "https://www.bernalierpups.com/guide/bernalier-puppy-price-washington/"
     },
     {
       "url": "https://www.bernalierpups.com/guide/bernalier-puppy-price-tucson-arizona/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-11-17T03:55:04Z",
+      "lastCrawl": "2026-11-28T14:50:30Z",
       "canonical": "https://www.bernalierpups.com/guide/bernalier-puppy-price-tucson-arizona/"
     },
     {
@@ -75,22 +131,22 @@
     },
     {
       "url": "https://www.bernalierpups.com/guide/bernalier-puppy-price-arizona/",
-      "verdict": "NEUTRAL",
-      "state": "Discovered - currently not indexed",
-      "lastCrawl": null,
-      "canonical": null
+      "verdict": "PASS",
+      "state": "Submitted and indexed",
+      "lastCrawl": "2026-11-28T14:49:57Z",
+      "canonical": "https://www.bernalierpups.com/guide/bernalier-puppy-price-arizona/"
     },
     {
       "url": "https://www.bernalierpups.com/guide/bernalier-puppy-price-colorado-springs-colorado/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-11-17T04:09:42Z",
+      "lastCrawl": "2026-11-28T14:51:41Z",
       "canonical": "https://www.bernalierpups.com/guide/bernalier-puppy-price-colorado-springs-colorado/"
     },
     {
       "url": "https://www.bernalierpups.com/guide/bernalier-puppy-price-denver-colorado/",
       "verdict": "NEUTRAL",
-      "state": "URL is unknown to Google",
+      "state": "Discovered - currently not indexed",
       "lastCrawl": null,
       "canonical": null
     },
@@ -98,105 +154,105 @@
       "url": "https://www.bernalierpups.com/guide/bernalier-puppy-price-colorado/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-11-13T03:13:32Z",
+      "lastCrawl": "2026-12-01T12:33:09Z",
       "canonical": "https://www.bernalierpups.com/guide/bernalier-puppy-price-colorado/"
     },
     {
       "url": "https://www.bernalierpups.com/guide/bernalier-puppy-price-ann-arbor-michigan/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-11-13T09:03:19Z",
+      "lastCrawl": "2026-11-28T14:51:01Z",
       "canonical": "https://www.bernalierpups.com/guide/bernalier-puppy-price-ann-arbor-michigan/"
     },
     {
       "url": "https://www.bernalierpups.com/guide/bernalier-puppy-price-naperville-illinois/",
-      "verdict": "NEUTRAL",
-      "state": "URL is unknown to Google",
-      "lastCrawl": null,
-      "canonical": null
+      "verdict": "PASS",
+      "state": "Submitted and indexed",
+      "lastCrawl": "2026-11-28T14:51:04Z",
+      "canonical": "https://www.bernalierpups.com/guide/bernalier-puppy-price-naperville-illinois/"
     },
     {
       "url": "https://www.bernalierpups.com/guide/bernalier-puppy-price-grand-rapids-michigan/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-11-09T18:03:01Z",
+      "lastCrawl": "2026-11-28T14:51:13Z",
       "canonical": "https://www.bernalierpups.com/guide/bernalier-puppy-price-grand-rapids-michigan/"
     },
     {
       "url": "https://www.bernalierpups.com/guide/bernalier-puppy-price-detroit-michigan/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-11-14T01:39:39Z",
+      "lastCrawl": "2026-11-28T14:50:43Z",
       "canonical": "https://www.bernalierpups.com/guide/bernalier-puppy-price-detroit-michigan/"
     },
     {
       "url": "https://www.bernalierpups.com/guide/bernalier-puppy-price-michigan/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-11-09T18:40:05Z",
+      "lastCrawl": "2026-12-03T03:19:34Z",
       "canonical": "https://www.bernalierpups.com/guide/bernalier-puppy-price-michigan/"
     },
     {
       "url": "https://www.bernalierpups.com/guide/bernalier-puppy-price-chicago-illinois/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-11-09T18:21:33Z",
+      "lastCrawl": "2026-12-03T05:32:29Z",
       "canonical": "https://www.bernalierpups.com/guide/bernalier-puppy-price-chicago-illinois/"
     },
     {
       "url": "https://www.bernalierpups.com/guide/bernalier-puppy-price-illinois/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-11-08T13:10:10Z",
+      "lastCrawl": "2026-11-28T14:49:59Z",
       "canonical": "https://www.bernalierpups.com/guide/bernalier-puppy-price-illinois/"
     },
     {
       "url": "https://www.bernalierpups.com/guide/bernalier-puppy-price-knoxville-tennessee/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-11-21T00:47:03Z",
+      "lastCrawl": "2026-11-28T14:51:02Z",
       "canonical": "https://www.bernalierpups.com/guide/bernalier-puppy-price-knoxville-tennessee/"
     },
     {
       "url": "https://www.bernalierpups.com/guide/bernalier-puppy-price-memphis-tennessee/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-11-25T05:28:55Z",
+      "lastCrawl": "2026-11-28T14:50:53Z",
       "canonical": "https://www.bernalierpups.com/guide/bernalier-puppy-price-memphis-tennessee/"
     },
     {
       "url": "https://www.bernalierpups.com/guide/bernalier-puppy-price-nashville-tennessee/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-11-15T05:26:57Z",
+      "lastCrawl": "2026-11-28T14:51:07Z",
       "canonical": "https://www.bernalierpups.com/guide/bernalier-puppy-price-nashville-tennessee/"
     },
     {
       "url": "https://www.bernalierpups.com/guide/bernalier-puppy-price-tennessee/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-11-15T03:34:05Z",
+      "lastCrawl": "2026-11-28T14:50:04Z",
       "canonical": "https://www.bernalierpups.com/guide/bernalier-puppy-price-tennessee/"
     },
     {
       "url": "https://www.bernalierpups.com/guide/bernalier-puppy-price-virginia-beach-virginia/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-11-19T12:14:51Z",
+      "lastCrawl": "2026-11-28T14:51:25Z",
       "canonical": "https://www.bernalierpups.com/guide/bernalier-puppy-price-virginia-beach-virginia/"
     },
     {
       "url": "https://www.bernalierpups.com/guide/bernalier-puppy-price-richmond-virginia/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-11-24T13:41:23Z",
+      "lastCrawl": "2026-11-28T14:50:46Z",
       "canonical": "https://www.bernalierpups.com/guide/bernalier-puppy-price-richmond-virginia/"
     },
     {
       "url": "https://www.bernalierpups.com/guide/bernalier-puppy-price-virginia/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-11-25T07:33:54Z",
+      "lastCrawl": "2026-11-28T14:50:02Z",
       "canonical": "https://www.bernalierpups.com/guide/bernalier-puppy-price-virginia/"
     },
     {
@@ -210,49 +266,49 @@
       "url": "https://www.bernalierpups.com/guide/bernalier-puppy-price-philadelphia-pennsylvania/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-11-17T19:22:29Z",
+      "lastCrawl": "2026-11-28T14:51:35Z",
       "canonical": "https://www.bernalierpups.com/guide/bernalier-puppy-price-philadelphia-pennsylvania/"
     },
     {
       "url": "https://www.bernalierpups.com/guide/bernalier-puppy-price-pennsylvania/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-11-13T17:00:04Z",
+      "lastCrawl": "2026-11-28T14:50:12Z",
       "canonical": "https://www.bernalierpups.com/guide/bernalier-puppy-price-pennsylvania/"
     },
     {
       "url": "https://www.bernalierpups.com/guide/bernalier-puppy-price-greenville-south-carolina/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-11-15T14:11:59Z",
+      "lastCrawl": "2026-12-02T13:20:27Z",
       "canonical": "https://www.bernalierpups.com/guide/bernalier-puppy-price-greenville-south-carolina/"
     },
     {
       "url": "https://www.bernalierpups.com/guide/bernalier-puppy-price-cincinnati-ohio/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-11-22T13:41:05Z",
+      "lastCrawl": "2026-11-28T14:50:39Z",
       "canonical": "https://www.bernalierpups.com/guide/bernalier-puppy-price-cincinnati-ohio/"
     },
     {
       "url": "https://www.bernalierpups.com/guide/bernalier-puppy-price-cleveland-ohio/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-11-13T02:50:45Z",
+      "lastCrawl": "2026-11-28T14:50:28Z",
       "canonical": "https://www.bernalierpups.com/guide/bernalier-puppy-price-cleveland-ohio/"
     },
     {
       "url": "https://www.bernalierpups.com/guide/bernalier-puppy-price-columbus-ohio/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-11-17T21:58:43Z",
+      "lastCrawl": "2026-11-28T14:50:18Z",
       "canonical": "https://www.bernalierpups.com/guide/bernalier-puppy-price-columbus-ohio/"
     },
     {
       "url": "https://www.bernalierpups.com/guide/bernalier-puppy-price-ohio/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-11-05T17:17:08Z",
+      "lastCrawl": "2026-11-28T14:49:50Z",
       "canonical": "https://www.bernalierpups.com/guide/bernalier-puppy-price-ohio/"
     },
     {
@@ -264,170 +320,170 @@
     },
     {
       "url": "https://www.bernalierpups.com/guide/bernalier-puppy-price-charleston-south-carolina/",
-      "verdict": "NEUTRAL",
-      "state": "Discovered - currently not indexed",
-      "lastCrawl": null,
-      "canonical": null
+      "verdict": "PASS",
+      "state": "Submitted and indexed",
+      "lastCrawl": "2026-11-28T14:51:33Z",
+      "canonical": "https://www.bernalierpups.com/guide/bernalier-puppy-price-charleston-south-carolina/"
     },
     {
       "url": "https://www.bernalierpups.com/guide/bernalier-puppy-price-south-carolina/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-11-05T18:05:38Z",
+      "lastCrawl": "2026-11-28T03:05:52Z",
       "canonical": "https://www.bernalierpups.com/guide/bernalier-puppy-price-south-carolina/"
     },
     {
       "url": "https://www.bernalierpups.com/guide/bernalier-puppy-price-atlanta-georgia/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-11-15T04:11:36Z",
+      "lastCrawl": "2026-11-28T14:50:33Z",
       "canonical": "https://www.bernalierpups.com/guide/bernalier-puppy-price-atlanta-georgia/"
     },
     {
       "url": "https://www.bernalierpups.com/guide/bernalier-puppy-price-columbia-south-carolina/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-11-25T10:03:57Z",
+      "lastCrawl": "2026-11-28T14:51:28Z",
       "canonical": "https://www.bernalierpups.com/guide/bernalier-puppy-price-columbia-south-carolina/"
     },
     {
       "url": "https://www.bernalierpups.com/guide/bernalier-puppy-price-savannah-georgia/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-11-22T13:16:06Z",
+      "lastCrawl": "2026-11-28T14:50:42Z",
       "canonical": "https://www.bernalierpups.com/guide/bernalier-puppy-price-savannah-georgia/"
     },
     {
       "url": "https://www.bernalierpups.com/guide/bernalier-puppy-price-georgia/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-11-15T15:51:02Z",
+      "lastCrawl": "2026-11-28T14:49:51Z",
       "canonical": "https://www.bernalierpups.com/guide/bernalier-puppy-price-georgia/"
     },
     {
       "url": "https://www.bernalierpups.com/guide/bernalier-puppy-price-rochester-new-york/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-11-23T12:51:24Z",
+      "lastCrawl": "2026-11-28T14:51:00Z",
       "canonical": "https://www.bernalierpups.com/guide/bernalier-puppy-price-rochester-new-york/"
     },
     {
       "url": "https://www.bernalierpups.com/guide/bernalier-puppy-price-raleigh-north-carolina/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-11-22T16:05:43Z",
+      "lastCrawl": "2026-11-28T14:51:15Z",
       "canonical": "https://www.bernalierpups.com/guide/bernalier-puppy-price-raleigh-north-carolina/"
     },
     {
       "url": "https://www.bernalierpups.com/guide/bernalier-puppy-price-greensboro-north-carolina/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-11-20T14:40:38Z",
+      "lastCrawl": "2026-11-28T14:51:37Z",
       "canonical": "https://www.bernalierpups.com/guide/bernalier-puppy-price-greensboro-north-carolina/"
     },
     {
       "url": "https://www.bernalierpups.com/guide/bernalier-puppy-price-charlotte-north-carolina/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-11-05T19:53:59Z",
+      "lastCrawl": "2026-11-28T14:51:30Z",
       "canonical": "https://www.bernalierpups.com/guide/bernalier-puppy-price-charlotte-north-carolina/"
     },
     {
       "url": "https://www.bernalierpups.com/guide/bernalier-puppy-price-north-carolina/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-11-05T18:59:54Z",
+      "lastCrawl": "2026-11-28T14:50:30Z",
       "canonical": "https://www.bernalierpups.com/guide/bernalier-puppy-price-north-carolina/"
     },
     {
       "url": "https://www.bernalierpups.com/guide/bernalier-puppy-price-orlando-florida/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-11-24T12:37:02Z",
+      "lastCrawl": "2026-11-28T14:50:35Z",
       "canonical": "https://www.bernalierpups.com/guide/bernalier-puppy-price-orlando-florida/"
     },
     {
       "url": "https://www.bernalierpups.com/guide/bernalier-puppy-price-miami-florida/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-11-17T07:51:15Z",
+      "lastCrawl": "2026-11-28T14:50:21Z",
       "canonical": "https://www.bernalierpups.com/guide/bernalier-puppy-price-miami-florida/"
     },
     {
       "url": "https://www.bernalierpups.com/guide/bernalier-puppy-price-sacramento-california/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-11-12T13:52:53Z",
+      "lastCrawl": "2026-11-28T14:51:12Z",
       "canonical": "https://www.bernalierpups.com/guide/bernalier-puppy-price-sacramento-california/"
     },
     {
       "url": "https://www.bernalierpups.com/guide/bernalier-puppy-price-san-francisco-california/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-11-13T00:58:11Z",
+      "lastCrawl": "2026-11-28T14:51:29Z",
       "canonical": "https://www.bernalierpups.com/guide/bernalier-puppy-price-san-francisco-california/"
     },
     {
       "url": "https://www.bernalierpups.com/guide/bernalier-puppy-price-austin-texas/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-11-18T11:31:54Z",
+      "lastCrawl": "2026-11-28T14:50:18Z",
       "canonical": "https://www.bernalierpups.com/guide/bernalier-puppy-price-austin-texas/"
     },
     {
       "url": "https://www.bernalierpups.com/guide/bernalier-puppy-price-san-diego-california/",
-      "verdict": "NEUTRAL",
-      "state": "Discovered - currently not indexed",
-      "lastCrawl": null,
-      "canonical": null
+      "verdict": "PASS",
+      "state": "Submitted and indexed",
+      "lastCrawl": "2026-11-28T14:51:09Z",
+      "canonical": "https://www.bernalierpups.com/guide/bernalier-puppy-price-san-diego-california/"
     },
     {
       "url": "https://www.bernalierpups.com/guide/bernalier-puppy-price-florida/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-11-13T16:48:54Z",
+      "lastCrawl": "2026-11-28T14:49:51Z",
       "canonical": "https://www.bernalierpups.com/guide/bernalier-puppy-price-florida/"
     },
     {
       "url": "https://www.bernalierpups.com/guide/bernalier-puppy-price-san-antonio-texas/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-11-14T15:17:27Z",
+      "lastCrawl": "2026-11-28T14:50:49Z",
       "canonical": "https://www.bernalierpups.com/guide/bernalier-puppy-price-san-antonio-texas/"
     },
     {
       "url": "https://www.bernalierpups.com/guide/bernalier-puppy-price-california/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-11-19T22:35:23Z",
+      "lastCrawl": "2026-11-28T14:50:08Z",
       "canonical": "https://www.bernalierpups.com/guide/bernalier-puppy-price-california/"
     },
     {
       "url": "https://www.bernalierpups.com/guide/bernalier-puppy-price-los-angeles-california/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-11-13T01:35:40Z",
+      "lastCrawl": "2026-11-28T14:51:21Z",
       "canonical": "https://www.bernalierpups.com/guide/bernalier-puppy-price-los-angeles-california/"
     },
     {
       "url": "https://www.bernalierpups.com/guide/bernalier-puppy-price-dallas-texas/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-11-23T15:44:57Z",
+      "lastCrawl": "2026-11-28T14:50:14Z",
       "canonical": "https://www.bernalierpups.com/guide/bernalier-puppy-price-dallas-texas/"
     },
     {
       "url": "https://www.bernalierpups.com/guide/bernalier-puppy-price-houston-texas/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-11-13T18:47:05Z",
+      "lastCrawl": "2026-11-28T14:50:24Z",
       "canonical": "https://www.bernalierpups.com/guide/bernalier-puppy-price-houston-texas/"
     },
     {
       "url": "https://www.bernalierpups.com/guide/bernalier-puppy-price-texas/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-11-15T07:56:57Z",
+      "lastCrawl": "2026-11-28T14:49:50Z",
       "canonical": "https://www.bernalierpups.com/guide/bernalier-puppy-price-texas/"
     }
   ]

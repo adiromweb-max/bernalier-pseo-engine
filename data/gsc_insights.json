@@ -1,26 +1,88 @@
 {
- "generated": "2026-11-25",
+ "generated": "2026-12-03",
  "strengthen": [
+  {
+   "page": "https://www.bernalierpups.com/guide/bernalier-small-bernese-mountain-dog/",
+   "queries": [
+    {
+     "q": "bernalier",
+     "clicks": 1,
+     "impr": 22,
+     "pos": 8.1
+    }
+   ]
+  },
   {
    "page": "https://www.bernalierpups.com/guide/bernalier-puppy-price-memphis-tennessee/",
    "queries": [
     {
      "q": "bernese mountain dog for sale memphis",
      "clicks": 0,
+     "impr": 21,
+     "pos": 16.2
+    }
+   ]
+  },
+  {
+   "page": "https://www.bernalierpups.com/guide/bernalier-mini-bernese-mountain-dog-full-grown-size/",
+   "queries": [
+    {
+     "q": "mini bernese mountain dog",
+     "clicks": 0,
      "impr": 13,
-     "pos": 17.5
+     "pos": 10
     }
    ]
   }
  ],
  "low_ctr": [],
- "cannibalization": [],
+ "cannibalization": [
+  {
+   "query": "bernalier",
+   "impressions": 64,
+   "pages": [
+    {
+     "page": "https://www.bernalierpups.com/guide/bernalier-mini-bernese-mountain-dog-full-grown-size/",
+     "impr": 27
+    },
+    {
+     "page": "https://www.bernalierpups.com/guide/bernalier-small-bernese-mountain-dog/",
+     "impr": 22
+    }
+   ]
+  },
+  {
+   "query": "bernalier dog",
+   "impressions": 11,
+   "pages": [
+    {
+     "page": "https://www.bernalierpups.com/guide/bernalier-mini-bernese-mountain-dog-full-grown-size/",
+     "impr": 8
+    },
+    {
+     "page": "https://www.bernalierpups.com/guide/bernalier-small-bernese-mountain-dog/",
+     "impr": 3
+    }
+   ]
+  }
+ ],
  "geo_demand": {},
  "expansion": {
   "enabled": true,
-  "pending_before": 22,
-  "added": [],
-  "total_pages_in_map": 88,
+  "pending_before": 14,
+  "added": [
+   "Durham, North Carolina",
+   "Winston-Salem, North Carolina",
+   "Asheville, North Carolina",
+   "Wilmington, North Carolina",
+   "Fayetteville, North Carolina",
+   "Chattanooga, Tennessee",
+   "Franklin, Tennessee",
+   "Fresno, California",
+   "Long Beach, California",
+   "Oakland, California"
+  ],
+  "total_pages_in_map": 98,
   "cap": 250
  }
 }
