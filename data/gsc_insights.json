@@ -1,14 +1,38 @@
 {
- "generated": "2026-12-03",
+ "generated": "2026-12-09",
  "strengthen": [
   {
-   "page": "https://www.bernalierpups.com/guide/bernalier-small-bernese-mountain-dog/",
+   "page": "https://www.bernalierpups.com/guide/bernalier-mini-bernese-mountain-dog-full-grown-size/",
    "queries": [
     {
      "q": "bernalier",
-     "clicks": 1,
-     "impr": 22,
-     "pos": 8.1
+     "clicks": 2,
+     "impr": 39,
+     "pos": 6.3
+    },
+    {
+     "q": "mini bernese mountain dog",
+     "clicks": 0,
+     "impr": 15,
+     "pos": 10
+    },
+    {
+     "q": "how big do mini bernese mountain dogs get",
+     "clicks": 0,
+     "impr": 12,
+     "pos": 6.8
+    },
+    {
+     "q": "mini bernese mountain dog full grown",
+     "clicks": 0,
+     "impr": 11,
+     "pos": 9.3
+    },
+    {
+     "q": "bernalier dog",
+     "clicks": 0,
+     "impr": 10,
+     "pos": 13.3
     }
    ]
   },
@@ -18,19 +42,47 @@
     {
      "q": "bernese mountain dog for sale memphis",
      "clicks": 0,
-     "impr": 21,
+     "impr": 25,
      "pos": 16.2
     }
    ]
   },
   {
-   "page": "https://www.bernalierpups.com/guide/bernalier-mini-bernese-mountain-dog-full-grown-size/",
+   "page": "https://www.bernalierpups.com/guide/bernalier-small-bernese-mountain-dog/",
    "queries": [
     {
-     "q": "mini bernese mountain dog",
+     "q": "bernalier",
+     "clicks": 1,
+     "impr": 23,
+     "pos": 8.3
+    },
+    {
+     "q": "bernalier puppies",
      "clicks": 0,
-     "impr": 13,
-     "pos": 10
+     "impr": 11,
+     "pos": 17.6
+    }
+   ]
+  },
+  {
+   "page": "https://www.bernalierpups.com/guide/bernalier-toy-bernese-mountain-dog/",
+   "queries": [
+    {
+     "q": "bernalier",
+     "clicks": 0,
+     "impr": 17,
+     "pos": 6.2
+    }
+   ]
+  },
+  {
+   "page": "https://www.bernalierpups.com/guide/bernalier-mini-bernese-mountain-dog-lifespan/",
+   "queries": [
+    {
+     "q": "mini bernese mountain dog lifespan",
+     "clicks": 0,
+     "impr": 10,
+     "pos": 7
     }
    ]
   }
@@ -38,30 +90,16 @@
  "low_ctr": [],
  "cannibalization": [
   {
-   "query": "bernalier",
-   "impressions": 64,
-   "pages": [
-    {
-     "page": "https://www.bernalierpups.com/guide/bernalier-mini-bernese-mountain-dog-full-grown-size/",
-     "impr": 27
-    },
-    {
-     "page": "https://www.bernalierpups.com/guide/bernalier-small-bernese-mountain-dog/",
-     "impr": 22
-    }
-   ]
-  },
-  {
    "query": "bernalier dog",
-   "impressions": 11,
+   "impressions": 22,
    "pages": [
     {
      "page": "https://www.bernalierpups.com/guide/bernalier-mini-bernese-mountain-dog-full-grown-size/",
-     "impr": 8
+     "impr": 10
     },
     {
      "page": "https://www.bernalierpups.com/guide/bernalier-small-bernese-mountain-dog/",
-     "impr": 3
+     "impr": 9
     }
    ]
   }
@@ -69,19 +107,8 @@
  "geo_demand": {},
  "expansion": {
   "enabled": true,
-  "pending_before": 14,
-  "added": [
-   "Durham, North Carolina",
-   "Winston-Salem, North Carolina",
-   "Asheville, North Carolina",
-   "Wilmington, North Carolina",
-   "Fayetteville, North Carolina",
-   "Chattanooga, Tennessee",
-   "Franklin, Tennessee",
-   "Fresno, California",
-   "Long Beach, California",
-   "Oakland, California"
-  ],
+  "pending_before": 16,
+  "added": [],
   "total_pages_in_map": 98,
   "cap": 250
  }

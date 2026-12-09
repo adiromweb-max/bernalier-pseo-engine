@@ -1,0 +1,1388 @@
+{
+ "date": "2026-12-09",
+ "window": {
+  "current": [
+   "2026-11-09",
+   "2026-12-06"
+  ],
+  "previous": [
+   "2026-10-12",
+   "2026-11-08"
+  ]
+ },
+ "totals": {
+  "clicks": 25,
+  "impressions": 1131,
+  "avg_position": 12.1,
+  "pages_with_impressions": 62
+ },
+ "prev_totals": {
+  "clicks": 2,
+  "impressions": 35,
+  "avg_position": 12.8,
+  "pages_with_impressions": 18
+ },
+ "pages": {
+  "https://www.bernalierpups.com/guide/bernalier-mini-bernese-mountain-dog-full-grown-size/": {
+   "clicks": 5,
+   "impressions": 357,
+   "ctr": 0.014005602240896359,
+   "position": 8.0,
+   "queries": [
+    {
+     "q": "bernalier",
+     "clicks": 2,
+     "impr": 39,
+     "pos": 6.3
+    },
+    {
+     "q": "mini bernese mountain dog",
+     "clicks": 0,
+     "impr": 15,
+     "pos": 10
+    },
+    {
+     "q": "how big do mini bernese mountain dogs get",
+     "clicks": 0,
+     "impr": 12,
+     "pos": 6.8
+    },
+    {
+     "q": "bernalier full grown",
+     "clicks": 1,
+     "impr": 11,
+     "pos": 2.6
+    },
+    {
+     "q": "bernese mountain dog mini full grown",
+     "clicks": 0,
+     "impr": 11,
+     "pos": 5.3
+    },
+    {
+     "q": "mini bernese mountain dog full grown",
+     "clicks": 0,
+     "impr": 11,
+     "pos": 9.3
+    },
+    {
+     "q": "bernalier dog",
+     "clicks": 0,
+     "impr": 10,
+     "pos": 13.3
+    },
+    {
+     "q": "mini bernese mountain dog size",
+     "clicks": 0,
+     "impr": 9,
+     "pos": 6.2
+    },
+    {
+     "q": "miniature bernese mountain dog size",
+     "clicks": 0,
+     "impr": 6,
+     "pos": 4.3
+    },
+    {
+     "q": "dwarf bernese mountain dog",
+     "clicks": 0,
+     "impr": 5,
+     "pos": 11.4
+    },
+    {
+     "q": "how big does a mini bernese mountain dog get",
+     "clicks": 0,
+     "impr": 5,
+     "pos": 3.8
+    },
+    {
+     "q": "bernalier puppies",
+     "clicks": 0,
+     "impr": 4,
+     "pos": 19.2
+    },
+    {
+     "q": "bernese mountain dog small",
+     "clicks": 0,
+     "impr": 4,
+     "pos": 9.8
+    },
+    {
+     "q": "is there a mini bernese mountain dog",
+     "clicks": 0,
+     "impr": 4,
+     "pos": 6
+    },
+    {
+     "q": "mini bernalier",
+     "clicks": 0,
+     "impr": 4,
+     "pos": 11
+    },
+    {
+     "q": "full grown mini bernese mountain dog",
+     "clicks": 0,
+     "impr": 3,
+     "pos": 3.7
+    },
+    {
+     "q": "grown miniature mini bernese mountain dog",
+     "clicks": 0,
+     "impr": 3,
+     "pos": 15.7
+    },
+    {
+     "q": "miniature bernese mountain dog full grown",
+     "clicks": 0,
+     "impr": 3,
+     "pos": 7.7
+    },
+    {
+     "q": "small bernese mountain dog",
+     "clicks": 0,
+     "impr": 3,
+     "pos": 27.7
+    },
+    {
+     "q": "bernaliers",
+     "clicks": 0,
+     "impr": 2,
+     "pos": 10
+    },
+    {
+     "q": "bernese mountain dog size",
+     "clicks": 0,
+     "impr": 2,
+     "pos": 12
+    },
+    {
+     "q": "miniature full grown mini bernese mountain dog",
+     "clicks": 0,
+     "impr": 2,
+     "pos": 29
+    },
+    {
+     "q": "smallest bernese mountain dog",
+     "clicks": 0,
+     "impr": 2,
+     "pos": 18
+    },
+    {
+     "q": "adult mini bernese mountain dog",
+     "clicks": 0,
+     "impr": 1,
+     "pos": 10
+    },
+    {
+     "q": "bernese dog size",
+     "clicks": 0,
+     "impr": 1,
+     "pos": 24
+    },
+    {
+     "q": "bernese mountain dog cavalier mix",
+     "clicks": 0,
+     "impr": 1,
+     "pos": 6
+    },
+    {
+     "q": "bernese mountain dog mini",
+     "clicks": 0,
+     "impr": 1,
+     "pos": 11
+    },
+    {
+     "q": "bernese small dog",
+     "clicks": 0,
+     "impr": 1,
+     "pos": 7
+    },
+    {
+     "q": "full grown bernese mountain dog mini",
+     "clicks": 0,
+     "impr": 1,
+     "pos": 9
+    },
+    {
+     "q": "full size mini bernese mountain dog",
+     "clicks": 0,
+     "impr": 1,
+     "pos": 33
+    },
+    {
+     "q": "is there a miniature bernese mountain dog",
+     "clicks": 0,
+     "impr": 1,
+     "pos": 5
+    },
+    {
+     "q": "mini berners",
+     "clicks": 0,
+     "impr": 1,
+     "pos": 86
+    },
+    {
+     "q": "mini bernese",
+     "clicks": 0,
+     "impr": 1,
+     "pos": 1
+    },
+    {
+     "q": "mini bernese dog",
+     "clicks": 0,
+     "impr": 1,
+     "pos": 12
+    },
+    {
+     "q": "mini bernese full grown",
+     "clicks": 0,
+     "impr": 1,
+     "pos": 5
+    },
+    {
+     "q": "mini bernese mountain dog adult",
+     "clicks": 0,
+     "impr": 1,
+     "pos": 19
+    },
+    {
+     "q": "mini bernese price",
+     "clicks": 0,
+     "impr": 1,
+     "pos": 16
+    },
+    {
+     "q": "skinny bernese mountain dog",
+     "clicks": 0,
+     "impr": 1,
+     "pos": 9
+    }
+   ]
+  },
+  "https://www.bernalierpups.com/guide/bernalier-puppy-price-california/": {
+   "clicks": 2,
+   "impressions": 20,
+   "ctr": 0.1,
+   "position": 7.8,
+   "queries": [
+    {
+     "q": "bernalier",
+     "clicks": 0,
+     "impr": 1,
+     "pos": 4
+    }
+   ]
+  },
+  "https://www.bernalierpups.com/guide/bernalier-puppy-price-greenville-south-carolina/": {
+   "clicks": 2,
+   "impressions": 5,
+   "ctr": 0.4,
+   "position": 5.4,
+   "queries": []
+  },
+  "https://www.bernalierpups.com/guide/bernalier-puppy-price-orlando-florida/": {
+   "clicks": 2,
+   "impressions": 8,
+   "ctr": 0.25,
+   "position": 4.9,
+   "queries": []
+  },
+  "https://www.bernalierpups.com/guide/bernalier-mini-bernese-mountain-dog-breeders/": {
+   "clicks": 1,
+   "impressions": 39,
+   "ctr": 0.02564102564102564,
+   "position": 31.1,
+   "queries": [
+    {
+     "q": "bernese cavalier mix",
+     "clicks": 1,
+     "impr": 3,
+     "pos": 66.7
+    },
+    {
+     "q": "bernalier",
+     "clicks": 0,
+     "impr": 3,
+     "pos": 9
+    },
+    {
+     "q": "bernalier puppies for sale",
+     "clicks": 0,
+     "impr": 2,
+     "pos": 82
+    },
+    {
+     "q": "mini bernese cavalier",
+     "clicks": 0,
+     "impr": 2,
+     "pos": 88.5
+    },
+    {
+     "q": "bernese king charles mix",
+     "clicks": 0,
+     "impr": 1,
+     "pos": 97
+    },
+    {
+     "q": "bernese mountain dog cavalier mix",
+     "clicks": 0,
+     "impr": 1,
+     "pos": 85
+    },
+    {
+     "q": "mini berners",
+     "clicks": 0,
+     "impr": 1,
+     "pos": 96
+    },
+    {
+     "q": "mini bernese mountain dog cavalier",
+     "clicks": 0,
+     "impr": 1,
+     "pos": 88
+    },
+    {
+     "q": "mini bernese price",
+     "clicks": 0,
+     "impr": 1,
+     "pos": 5
+    }
+   ]
+  },
+  "https://www.bernalierpups.com/guide/bernalier-mini-bernese-mountain-dog-lifespan/": {
+   "clicks": 1,
+   "impressions": 116,
+   "ctr": 0.008620689655172414,
+   "position": 22.8,
+   "queries": [
+    {
+     "q": "bernese mountain dog lifespan",
+     "clicks": 0,
+     "impr": 10,
+     "pos": 48
+    },
+    {
+     "q": "mini bernese mountain dog lifespan",
+     "clicks": 0,
+     "impr": 10,
+     "pos": 7
+    },
+    {
+     "q": "bernese mountain dog life expectancy",
+     "clicks": 0,
+     "impr": 3,
+     "pos": 48
+    },
+    {
+     "q": "bernese mountain dog lifespan male",
+     "clicks": 0,
+     "impr": 3,
+     "pos": 53
+    },
+    {
+     "q": "average lifespan of bernese mountain dog",
+     "clicks": 0,
+     "impr": 2,
+     "pos": 42
+    },
+    {
+     "q": "bernese mountain dog life span",
+     "clicks": 0,
+     "impr": 2,
+     "pos": 51.5
+    },
+    {
+     "q": "life span of bernese mountain dog",
+     "clicks": 0,
+     "impr": 2,
+     "pos": 50
+    },
+    {
+     "q": "lifespan of bernese mountain dog",
+     "clicks": 0,
+     "impr": 2,
+     "pos": 40
+    },
+    {
+     "q": "average lifespan of a bernese mountain dog",
+     "clicks": 0,
+     "impr": 1,
+     "pos": 38
+    },
+    {
+     "q": "berner life expectancy",
+     "clicks": 0,
+     "impr": 1,
+     "pos": 55
+    },
+    {
+     "q": "bernese mountain dogs lifespan",
+     "clicks": 0,
+     "impr": 1,
+     "pos": 40
+    },
+    {
+     "q": "how long do bernese mountain dog live",
+     "clicks": 0,
+     "impr": 1,
+     "pos": 46
+    },
+    {
+     "q": "how long do bernese mountain dogs live",
+     "clicks": 0,
+     "impr": 1,
+     "pos": 52
+    },
+    {
+     "q": "how long do female bernese mountain dogs live",
+     "clicks": 0,
+     "impr": 1,
+     "pos": 54
+    },
+    {
+     "q": "lifespan of a bernese mountain dog",
+     "clicks": 0,
+     "impr": 1,
+     "pos": 40
+    },
+    {
+     "q": "mini bernedoodle life expectancy",
+     "clicks": 0,
+     "impr": 1,
+     "pos": 17
+    },
+    {
+     "q": "mini berner",
+     "clicks": 0,
+     "impr": 1,
+     "pos": 26
+    },
+    {
+     "q": "st bernese mountain dog lifespan",
+     "clicks": 0,
+     "impr": 1,
+     "pos": 70
+    },
+    {
+     "q": "what dog breed lives the shortest",
+     "clicks": 0,
+     "impr": 1,
+     "pos": 1
+    },
+    {
+     "q": "what is the life expectancy of a bernese mountain dog",
+     "clicks": 0,
+     "impr": 1,
+     "pos": 47
+    },
+    {
+     "q": "why do bernese mountain dogs have a short lifespan",
+     "clicks": 0,
+     "impr": 1,
+     "pos": 38
+    }
+   ]
+  },
+  "https://www.bernalierpups.com/guide/bernalier-puppy-price-atlanta-georgia/": {
+   "clicks": 1,
+   "impressions": 12,
+   "ctr": 0.08333333333333333,
+   "position": 7.2,
+   "queries": [
+    {
+     "q": "bernalier",
+     "clicks": 0,
+     "impr": 6,
+     "pos": 7.7
+    },
+    {
+     "q": "bernalier puppies",
+     "clicks": 1,
+     "impr": 2,
+     "pos": 8
+    }
+   ]
+  },
+  "https://www.bernalierpups.com/guide/bernalier-puppy-price-austin-texas/": {
+   "clicks": 1,
+   "impressions": 2,
+   "ctr": 0.5,
+   "position": 3.5,
+   "queries": []
+  },
+  "https://www.bernalierpups.com/guide/bernalier-puppy-price-charlotte-north-carolina/": {
+   "clicks": 1,
+   "impressions": 7,
+   "ctr": 0.14285714285714285,
+   "position": 5.7,
+   "queries": [
+    {
+     "q": "bernalier puppies for sale near me",
+     "clicks": 0,
+     "impr": 1,
+     "pos": 3
+    }
+   ]
+  },
+  "https://www.bernalierpups.com/guide/bernalier-puppy-price-detroit-michigan/": {
+   "clicks": 1,
+   "impressions": 14,
+   "ctr": 0.07142857142857142,
+   "position": 8.1,
+   "queries": [
+    {
+     "q": "bernalier puppies",
+     "clicks": 0,
+     "impr": 1,
+     "pos": 8
+    }
+   ]
+  },
+  "https://www.bernalierpups.com/guide/bernalier-puppy-price-florida/": {
+   "clicks": 1,
+   "impressions": 5,
+   "ctr": 0.2,
+   "position": 7.6,
+   "queries": []
+  },
+  "https://www.bernalierpups.com/guide/bernalier-puppy-price-knoxville-tennessee/": {
+   "clicks": 1,
+   "impressions": 7,
+   "ctr": 0.14285714285714285,
+   "position": 6.6,
+   "queries": []
+  },
+  "https://www.bernalierpups.com/guide/bernalier-puppy-price-massachusetts/": {
+   "clicks": 1,
+   "impressions": 16,
+   "ctr": 0.0625,
+   "position": 8.6,
+   "queries": [
+    {
+     "q": "bernalier puppies",
+     "clicks": 0,
+     "impr": 2,
+     "pos": 8.5
+    },
+    {
+     "q": "bernalier",
+     "clicks": 0,
+     "impr": 1,
+     "pos": 4
+    }
+   ]
+  },
+  "https://www.bernalierpups.com/guide/bernalier-puppy-price-sacramento-california/": {
+   "clicks": 1,
+   "impressions": 3,
+   "ctr": 0.3333333333333333,
+   "position": 4.7,
+   "queries": [
+    {
+     "q": "bernalier puppies near me",
+     "clicks": 0,
+     "impr": 1,
+     "pos": 5
+    }
+   ]
+  },
+  "https://www.bernalierpups.com/guide/bernalier-puppy-price-san-diego-california/": {
+   "clicks": 1,
+   "impressions": 1,
+   "ctr": 1,
+   "position": 3,
+   "queries": []
+  },
+  "https://www.bernalierpups.com/guide/bernalier-puppy-price-san-francisco-california/": {
+   "clicks": 1,
+   "impressions": 4,
+   "ctr": 0.25,
+   "position": 2.2,
+   "queries": []
+  },
+  "https://www.bernalierpups.com/guide/bernalier-puppy-price-texas/": {
+   "clicks": 1,
+   "impressions": 4,
+   "ctr": 0.25,
+   "position": 7.8,
+   "queries": []
+  },
+  "https://www.bernalierpups.com/guide/bernalier-small-bernese-mountain-dog/": {
+   "clicks": 1,
+   "impressions": 147,
+   "ctr": 0.006802721088435374,
+   "position": 12.0,
+   "queries": [
+    {
+     "q": "bernalier",
+     "clicks": 1,
+     "impr": 23,
+     "pos": 8.3
+    },
+    {
+     "q": "bernalier puppies",
+     "clicks": 0,
+     "impr": 11,
+     "pos": 17.6
+    },
+    {
+     "q": "bernalier dog",
+     "clicks": 0,
+     "impr": 9,
+     "pos": 4.9
+    },
+    {
+     "q": "mini bernese",
+     "clicks": 0,
+     "impr": 9,
+     "pos": 10.2
+    },
+    {
+     "q": "small bernese",
+     "clicks": 0,
+     "impr": 5,
+     "pos": 14.4
+    },
+    {
+     "q": "bernese cavalier mix",
+     "clicks": 0,
+     "impr": 4,
+     "pos": 34
+    },
+    {
+     "q": "cavalier bernese mountain dog mix",
+     "clicks": 0,
+     "impr": 3,
+     "pos": 10.3
+    },
+    {
+     "q": "mini bernese cavalier",
+     "clicks": 0,
+     "impr": 3,
+     "pos": 51.3
+    },
+    {
+     "q": "bernalier full grown",
+     "clicks": 0,
+     "impr": 2,
+     "pos": 13
+    },
+    {
+     "q": "bernese cavalier mix adult",
+     "clicks": 0,
+     "impr": 2,
+     "pos": 21
+    },
+    {
+     "q": "bernese mountain dog cavalier mix",
+     "clicks": 0,
+     "impr": 2,
+     "pos": 55.5
+    },
+    {
+     "q": "bernese mountain dog king charles mix",
+     "clicks": 0,
+     "impr": 2,
+     "pos": 10
+    },
+    {
+     "q": "full grown bernese cavalier mix",
+     "clicks": 0,
+     "impr": 2,
+     "pos": 7
+    },
+    {
+     "q": "bernelier",
+     "clicks": 0,
+     "impr": 1,
+     "pos": 9
+    },
+    {
+     "q": "bernese king charles mix",
+     "clicks": 0,
+     "impr": 1,
+     "pos": 10
+    },
+    {
+     "q": "bernese mountain dog and cavalier king charles mix",
+     "clicks": 0,
+     "impr": 1,
+     "pos": 10
+    },
+    {
+     "q": "bernese mountain dog cavalier king charles spaniel mix",
+     "clicks": 0,
+     "impr": 1,
+     "pos": 10
+    },
+    {
+     "q": "bernese mountain dog king cavalier mix",
+     "clicks": 0,
+     "impr": 1,
+     "pos": 9
+    },
+    {
+     "q": "mini bermese",
+     "clicks": 0,
+     "impr": 1,
+     "pos": 11
+    },
+    {
+     "q": "mini bernalier",
+     "clicks": 0,
+     "impr": 1,
+     "pos": 17
+    },
+    {
+     "q": "mini bernese mix",
+     "clicks": 0,
+     "impr": 1,
+     "pos": 20
+    },
+    {
+     "q": "mini bernese mountain",
+     "clicks": 0,
+     "impr": 1,
+     "pos": 14
+    },
+    {
+     "q": "mini bernese mountain dog cavalier",
+     "clicks": 0,
+     "impr": 1,
+     "pos": 68
+    },
+    {
+     "q": "miniature bernese",
+     "clicks": 0,
+     "impr": 1,
+     "pos": 6
+    }
+   ]
+  },
+  "https://www.bernalierpups.com/guide/bernalier-puppy-price-alabama/": {
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 5.8,
+   "queries": [
+    {
+     "q": "bernalier",
+     "clicks": 0,
+     "impr": 1,
+     "pos": 3
+    }
+   ]
+  },
+  "https://www.bernalierpups.com/guide/bernalier-puppy-price-ann-arbor-michigan/": {
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11,
+   "queries": []
+  },
+  "https://www.bernalierpups.com/guide/bernalier-puppy-price-arizona/": {
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 7,
+   "queries": []
+  },
+  "https://www.bernalierpups.com/guide/bernalier-puppy-price-augusta-georgia/": {
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 5,
+   "queries": []
+  },
+  "https://www.bernalierpups.com/guide/bernalier-puppy-price-boston-massachusetts/": {
+   "clicks": 0,
+   "impressions": 9,
+   "ctr": 0,
+   "position": 7.7,
+   "queries": [
+    {
+     "q": "bernalier puppies",
+     "clicks": 0,
+     "impr": 1,
+     "pos": 14
+    }
+   ]
+  },
+  "https://www.bernalierpups.com/guide/bernalier-puppy-price-chicago-illinois/": {
+   "clicks": 0,
+   "impressions": 6,
+   "ctr": 0,
+   "position": 4.5,
+   "queries": [
+    {
+     "q": "bernalier",
+     "clicks": 0,
+     "impr": 2,
+     "pos": 2
+    },
+    {
+     "q": "bernalier puppies near me",
+     "clicks": 0,
+     "impr": 1,
+     "pos": 3
+    }
+   ]
+  },
+  "https://www.bernalierpups.com/guide/bernalier-puppy-price-cincinnati-ohio/": {
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 4.5,
+   "queries": []
+  },
+  "https://www.bernalierpups.com/guide/bernalier-puppy-price-cleveland-ohio/": {
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 4,
+   "queries": []
+  },
+  "https://www.bernalierpups.com/guide/bernalier-puppy-price-colorado/": {
+   "clicks": 0,
+   "impressions": 26,
+   "ctr": 0,
+   "position": 7.3,
+   "queries": [
+    {
+     "q": "bernalier",
+     "clicks": 0,
+     "impr": 1,
+     "pos": 7
+    },
+    {
+     "q": "bernalier puppies",
+     "clicks": 0,
+     "impr": 1,
+     "pos": 10
+    }
+   ]
+  },
+  "https://www.bernalierpups.com/guide/bernalier-puppy-price-columbia-south-carolina/": {
+   "clicks": 0,
+   "impressions": 7,
+   "ctr": 0,
+   "position": 5.7,
+   "queries": []
+  },
+  "https://www.bernalierpups.com/guide/bernalier-puppy-price-columbus-ohio/": {
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 6.3,
+   "queries": []
+  },
+  "https://www.bernalierpups.com/guide/bernalier-puppy-price-dallas-texas/": {
+   "clicks": 0,
+   "impressions": 7,
+   "ctr": 0,
+   "position": 7.1,
+   "queries": [
+    {
+     "q": "bernalier puppies",
+     "clicks": 0,
+     "impr": 1,
+     "pos": 5
+    }
+   ]
+  },
+  "https://www.bernalierpups.com/guide/bernalier-puppy-price-georgia/": {
+   "clicks": 0,
+   "impressions": 6,
+   "ctr": 0,
+   "position": 10.8,
+   "queries": []
+  },
+  "https://www.bernalierpups.com/guide/bernalier-puppy-price-grand-rapids-michigan/": {
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 6,
+   "queries": []
+  },
+  "https://www.bernalierpups.com/guide/bernalier-puppy-price-greensboro-north-carolina/": {
+   "clicks": 0,
+   "impressions": 17,
+   "ctr": 0,
+   "position": 8.8,
+   "queries": [
+    {
+     "q": "bernalier puppies near me",
+     "clicks": 0,
+     "impr": 2,
+     "pos": 10.5
+    },
+    {
+     "q": "bernalier puppies",
+     "clicks": 0,
+     "impr": 1,
+     "pos": 11
+    }
+   ]
+  },
+  "https://www.bernalierpups.com/guide/bernalier-puppy-price-houston-texas/": {
+   "clicks": 0,
+   "impressions": 9,
+   "ctr": 0,
+   "position": 6.9,
+   "queries": []
+  },
+  "https://www.bernalierpups.com/guide/bernalier-puppy-price-illinois/": {
+   "clicks": 0,
+   "impressions": 7,
+   "ctr": 0,
+   "position": 9.3,
+   "queries": []
+  },
+  "https://www.bernalierpups.com/guide/bernalier-puppy-price-indiana/": {
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 8,
+   "queries": [
+    {
+     "q": "bernese mountain dog price",
+     "clicks": 0,
+     "impr": 1,
+     "pos": 11
+    }
+   ]
+  },
+  "https://www.bernalierpups.com/guide/bernalier-puppy-price-indianapolis-indiana/": {
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 6,
+   "queries": [
+    {
+     "q": "bernalier puppies",
+     "clicks": 0,
+     "impr": 1,
+     "pos": 6
+    }
+   ]
+  },
+  "https://www.bernalierpups.com/guide/bernalier-puppy-price-kentucky/": {
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 4,
+   "queries": []
+  },
+  "https://www.bernalierpups.com/guide/bernalier-puppy-price-los-angeles-california/": {
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 8.2,
+   "queries": [
+    {
+     "q": "bernalier",
+     "clicks": 0,
+     "impr": 1,
+     "pos": 8
+    }
+   ]
+  },
+  "https://www.bernalierpups.com/guide/bernalier-puppy-price-memphis-tennessee/": {
+   "clicks": 0,
+   "impressions": 50,
+   "ctr": 0,
+   "position": 35.1,
+   "queries": [
+    {
+     "q": "bernese mountain dog for sale memphis",
+     "clicks": 0,
+     "impr": 25,
+     "pos": 16.2
+    },
+    {
+     "q": "saint bernard puppies for sale memphis",
+     "clicks": 0,
+     "impr": 23,
+     "pos": 57.7
+    }
+   ]
+  },
+  "https://www.bernalierpups.com/guide/bernalier-puppy-price-miami-florida/": {
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 9.5,
+   "queries": []
+  },
+  "https://www.bernalierpups.com/guide/bernalier-puppy-price-michigan/": {
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 9.2,
+   "queries": []
+  },
+  "https://www.bernalierpups.com/guide/bernalier-puppy-price-naperville-illinois/": {
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 8.5,
+   "queries": []
+  },
+  "https://www.bernalierpups.com/guide/bernalier-puppy-price-nashville-tennessee/": {
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 6,
+   "queries": []
+  },
+  "https://www.bernalierpups.com/guide/bernalier-puppy-price-new-jersey/": {
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 6.3,
+   "queries": []
+  },
+  "https://www.bernalierpups.com/guide/bernalier-puppy-price-north-carolina/": {
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 4.4,
+   "queries": []
+  },
+  "https://www.bernalierpups.com/guide/bernalier-puppy-price-ohio/": {
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 45,
+   "queries": [
+    {
+     "q": "\"puppies in columbus\"",
+     "clicks": 0,
+     "impr": 1,
+     "pos": 45
+    }
+   ]
+  },
+  "https://www.bernalierpups.com/guide/bernalier-puppy-price-pennsylvania/": {
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 8,
+   "queries": []
+  },
+  "https://www.bernalierpups.com/guide/bernalier-puppy-price-philadelphia-pennsylvania/": {
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 11.7,
+   "queries": []
+  },
+  "https://www.bernalierpups.com/guide/bernalier-puppy-price-pittsburgh-pennsylvania/": {
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 6.7,
+   "queries": []
+  },
+  "https://www.bernalierpups.com/guide/bernalier-puppy-price-raleigh-north-carolina/": {
+   "clicks": 0,
+   "impressions": 22,
+   "ctr": 0,
+   "position": 8.5,
+   "queries": [
+    {
+     "q": "bernalier full grown",
+     "clicks": 0,
+     "impr": 3,
+     "pos": 10.3
+    },
+    {
+     "q": "bernalier puppies",
+     "clicks": 0,
+     "impr": 1,
+     "pos": 9
+    },
+    {
+     "q": "bernalier puppies for sale",
+     "clicks": 0,
+     "impr": 1,
+     "pos": 9
+    }
+   ]
+  },
+  "https://www.bernalierpups.com/guide/bernalier-puppy-price-rochester-new-york/": {
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 2,
+   "queries": []
+  },
+  "https://www.bernalierpups.com/guide/bernalier-puppy-price-savannah-georgia/": {
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 12,
+   "queries": []
+  },
+  "https://www.bernalierpups.com/guide/bernalier-puppy-price-seattle-washington/": {
+   "clicks": 0,
+   "impressions": 7,
+   "ctr": 0,
+   "position": 6,
+   "queries": []
+  },
+  "https://www.bernalierpups.com/guide/bernalier-puppy-price-south-carolina/": {
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 8.4,
+   "queries": []
+  },
+  "https://www.bernalierpups.com/guide/bernalier-puppy-price-spokane-washington/": {
+   "clicks": 0,
+   "impressions": 6,
+   "ctr": 0,
+   "position": 8,
+   "queries": []
+  },
+  "https://www.bernalierpups.com/guide/bernalier-puppy-price-tucson-arizona/": {
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 2,
+   "queries": []
+  },
+  "https://www.bernalierpups.com/guide/bernalier-puppy-price-virginia-beach-virginia/": {
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 12.7,
+   "queries": []
+  },
+  "https://www.bernalierpups.com/guide/bernalier-puppy-price-virginia/": {
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 12.4,
+   "queries": [
+    {
+     "q": "bernalier puppies near me",
+     "clicks": 0,
+     "impr": 1,
+     "pos": 5
+    }
+   ]
+  },
+  "https://www.bernalierpups.com/guide/bernalier-puppy-price-washington/": {
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 10.7,
+   "queries": []
+  },
+  "https://www.bernalierpups.com/guide/bernalier-teacup-bernese-mountain-dog/": {
+   "clicks": 0,
+   "impressions": 37,
+   "ctr": 0,
+   "position": 9.9,
+   "queries": [
+    {
+     "q": "bernalier puppies",
+     "clicks": 0,
+     "impr": 9,
+     "pos": 10.3
+    },
+    {
+     "q": "teacup bernese mountain dog",
+     "clicks": 0,
+     "impr": 7,
+     "pos": 12
+    },
+    {
+     "q": "bernese mountain dog teacup",
+     "clicks": 0,
+     "impr": 3,
+     "pos": 8
+    },
+    {
+     "q": "teacup mini bernese mountain dog",
+     "clicks": 0,
+     "impr": 2,
+     "pos": 2
+    },
+    {
+     "q": "bernalier dog",
+     "clicks": 0,
+     "impr": 1,
+     "pos": 33
+    }
+   ]
+  },
+  "https://www.bernalierpups.com/guide/bernalier-toy-bernese-mountain-dog/": {
+   "clicks": 0,
+   "impressions": 71,
+   "ctr": 0,
+   "position": 9.8,
+   "queries": [
+    {
+     "q": "bernalier",
+     "clicks": 0,
+     "impr": 17,
+     "pos": 6.2
+    },
+    {
+     "q": "toy bernese mountain dog",
+     "clicks": 0,
+     "impr": 11,
+     "pos": 5.8
+    },
+    {
+     "q": "bernalier full grown",
+     "clicks": 0,
+     "impr": 5,
+     "pos": 7.8
+    },
+    {
+     "q": "bernese mountain dog cavalier mix",
+     "clicks": 0,
+     "impr": 4,
+     "pos": 28.8
+    },
+    {
+     "q": "bernalier dog",
+     "clicks": 0,
+     "impr": 2,
+     "pos": 9
+    },
+    {
+     "q": "bernalier puppies",
+     "clicks": 0,
+     "impr": 2,
+     "pos": 51.5
+    },
+    {
+     "q": "bernaliers",
+     "clicks": 0,
+     "impr": 2,
+     "pos": 5
+    },
+    {
+     "q": "bernese cavalier mix",
+     "clicks": 0,
+     "impr": 1,
+     "pos": 46
+    }
+   ]
+  }
+ },
+ "prev_pages": {
+  "https://www.bernalierpups.com/guide/bernalier-puppy-price-illinois/": {
+   "clicks": 1,
+   "impressions": 4,
+   "ctr": 0.25,
+   "position": 7.2
+  },
+  "https://www.bernalierpups.com/guide/bernalier-puppy-price-nashville-tennessee/": {
+   "clicks": 1,
+   "impressions": 1,
+   "ctr": 1,
+   "position": 5
+  },
+  "https://www.bernalierpups.com/guide/bernalier-puppy-price-atlanta-georgia/": {
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 6
+  },
+  "https://www.bernalierpups.com/guide/bernalier-puppy-price-augusta-georgia/": {
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 7
+  },
+  "https://www.bernalierpups.com/guide/bernalier-puppy-price-austin-texas/": {
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 4
+  },
+  "https://www.bernalierpups.com/guide/bernalier-puppy-price-california/": {
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 5.5
+  },
+  "https://www.bernalierpups.com/guide/bernalier-puppy-price-cincinnati-ohio/": {
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 6.5
+  },
+  "https://www.bernalierpups.com/guide/bernalier-puppy-price-columbus-ohio/": {
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 2
+  },
+  "https://www.bernalierpups.com/guide/bernalier-puppy-price-florida/": {
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 12
+  },
+  "https://www.bernalierpups.com/guide/bernalier-puppy-price-georgia/": {
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 9
+  },
+  "https://www.bernalierpups.com/guide/bernalier-puppy-price-knoxville-tennessee/": {
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 5
+  },
+  "https://www.bernalierpups.com/guide/bernalier-puppy-price-memphis-tennessee/": {
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 51.2
+  },
+  "https://www.bernalierpups.com/guide/bernalier-puppy-price-north-carolina/": {
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 4
+  },
+  "https://www.bernalierpups.com/guide/bernalier-puppy-price-ohio/": {
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 13
+  },
+  "https://www.bernalierpups.com/guide/bernalier-puppy-price-orlando-florida/": {
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10
+  },
+  "https://www.bernalierpups.com/guide/bernalier-puppy-price-philadelphia-pennsylvania/": {
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 12
+  },
+  "https://www.bernalierpups.com/guide/bernalier-puppy-price-raleigh-north-carolina/": {
+   "clicks": 0,
+   "impressions": 9,
+   "ctr": 0,
+   "position": 9.2
+  },
+  "https://www.bernalierpups.com/guide/bernalier-puppy-price-south-carolina/": {
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11
+  }
+ }
+}
