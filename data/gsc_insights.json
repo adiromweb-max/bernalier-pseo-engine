@@ -1,49 +1,38 @@
 {
- "generated": "2026-12-09",
+ "generated": "2026-12-16",
  "strengthen": [
   {
    "page": "https://www.bernalierpups.com/guide/bernalier-mini-bernese-mountain-dog-full-grown-size/",
    "queries": [
     {
-     "q": "bernalier",
-     "clicks": 2,
-     "impr": 39,
-     "pos": 6.3
+     "q": "mini bernese mountain dog",
+     "clicks": 1,
+     "impr": 77,
+     "pos": 9.8
     },
     {
-     "q": "mini bernese mountain dog",
-     "clicks": 0,
-     "impr": 15,
-     "pos": 10
+     "q": "bernalier",
+     "clicks": 2,
+     "impr": 45,
+     "pos": 6.7
     },
     {
      "q": "how big do mini bernese mountain dogs get",
      "clicks": 0,
-     "impr": 12,
-     "pos": 6.8
+     "impr": 26,
+     "pos": 6.7
     },
     {
      "q": "mini bernese mountain dog full grown",
      "clicks": 0,
-     "impr": 11,
-     "pos": 9.3
+     "impr": 21,
+     "pos": 8.3
     },
     {
      "q": "bernalier dog",
      "clicks": 0,
-     "impr": 10,
-     "pos": 13.3
-    }
-   ]
-  },
-  {
-   "page": "https://www.bernalierpups.com/guide/bernalier-puppy-price-memphis-tennessee/",
-   "queries": [
-    {
-     "q": "bernese mountain dog for sale memphis",
-     "clicks": 0,
-     "impr": 25,
-     "pos": 16.2
+     "impr": 15,
+     "pos": 12.5
     }
    ]
   },
@@ -53,14 +42,31 @@
     {
      "q": "bernalier",
      "clicks": 1,
-     "impr": 23,
-     "pos": 8.3
+     "impr": 32,
+     "pos": 8.2
     },
     {
      "q": "bernalier puppies",
      "clicks": 0,
-     "impr": 11,
-     "pos": 17.6
+     "impr": 19,
+     "pos": 14.4
+    },
+    {
+     "q": "mini bernese",
+     "clicks": 0,
+     "impr": 12,
+     "pos": 9.2
+    }
+   ]
+  },
+  {
+   "page": "https://www.bernalierpups.com/guide/bernalier-puppy-price-memphis-tennessee/",
+   "queries": [
+    {
+     "q": "bernese mountain dog for sale memphis",
+     "clicks": 0,
+     "impr": 28,
+     "pos": 15.4
     }
    ]
   },
@@ -70,7 +76,13 @@
     {
      "q": "bernalier",
      "clicks": 0,
-     "impr": 17,
+     "impr": 20,
+     "pos": 6.2
+    },
+    {
+     "q": "toy bernese mountain dog",
+     "clicks": 0,
+     "impr": 20,
      "pos": 6.2
     }
    ]
@@ -81,8 +93,25 @@
     {
      "q": "mini bernese mountain dog lifespan",
      "clicks": 0,
-     "impr": 10,
-     "pos": 7
+     "impr": 18,
+     "pos": 7.8
+    }
+   ]
+  },
+  {
+   "page": "https://www.bernalierpups.com/guide/bernalier-teacup-bernese-mountain-dog/",
+   "queries": [
+    {
+     "q": "bernalier puppies",
+     "clicks": 0,
+     "impr": 17,
+     "pos": 10.4
+    },
+    {
+     "q": "teacup bernese mountain dog",
+     "clicks": 0,
+     "impr": 11,
+     "pos": 9.4
     }
    ]
   }
@@ -90,16 +119,58 @@
  "low_ctr": [],
  "cannibalization": [
   {
-   "query": "bernalier dog",
-   "impressions": 22,
+   "query": "bernalier",
+   "impressions": 112,
    "pages": [
     {
      "page": "https://www.bernalierpups.com/guide/bernalier-mini-bernese-mountain-dog-full-grown-size/",
-     "impr": 10
+     "impr": 45
     },
     {
      "page": "https://www.bernalierpups.com/guide/bernalier-small-bernese-mountain-dog/",
-     "impr": 9
+     "impr": 32
+    }
+   ]
+  },
+  {
+   "query": "bernalier puppies",
+   "impressions": 65,
+   "pages": [
+    {
+     "page": "https://www.bernalierpups.com/guide/bernalier-small-bernese-mountain-dog/",
+     "impr": 19
+    },
+    {
+     "page": "https://www.bernalierpups.com/guide/bernalier-teacup-bernese-mountain-dog/",
+     "impr": 17
+    }
+   ]
+  },
+  {
+   "query": "bernalier dog",
+   "impressions": 31,
+   "pages": [
+    {
+     "page": "https://www.bernalierpups.com/guide/bernalier-mini-bernese-mountain-dog-full-grown-size/",
+     "impr": 15
+    },
+    {
+     "page": "https://www.bernalierpups.com/guide/bernalier-small-bernese-mountain-dog/",
+     "impr": 13
+    }
+   ]
+  },
+  {
+   "query": "mini bernese",
+   "impressions": 16,
+   "pages": [
+    {
+     "page": "https://www.bernalierpups.com/guide/bernalier-small-bernese-mountain-dog/",
+     "impr": 12
+    },
+    {
+     "page": "https://www.bernalierpups.com/guide/bernalier-mini-bernese-mountain-dog-full-grown-size/",
+     "impr": 4
     }
    ]
   }
@@ -107,9 +178,20 @@
  "geo_demand": {},
  "expansion": {
   "enabled": true,
-  "pending_before": 16,
-  "added": [],
-  "total_pages_in_map": 98,
+  "pending_before": 8,
+  "added": [
+   "Bakersfield, California",
+   "Anaheim, California",
+   "Irvine, California",
+   "Riverside, California",
+   "San Jose, California",
+   "Aurora, Colorado",
+   "Fort Collins, Colorado",
+   "Boulder, Colorado",
+   "Fort Lauderdale, Florida",
+   "St. Petersburg, Florida"
+  ],
+  "total_pages_in_map": 108,
   "cap": 250
  }
 }
