@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23",
+ "generated": "2026-12-30",
  "strengthen": [
   {
    "page": "https://www.bernalierpups.com/guide/bernalier-mini-bernese-mountain-dog-full-grown-size/",
@@ -7,61 +7,43 @@
     {
      "q": "mini bernese mountain dog",
      "clicks": 1,
-     "impr": 89,
-     "pos": 11.4
-    },
-    {
-     "q": "bernalier",
-     "clicks": 2,
-     "impr": 47,
-     "pos": 8.3
+     "impr": 82,
+     "pos": 13.4
     },
     {
      "q": "how big do mini bernese mountain dogs get",
      "clicks": 1,
-     "impr": 42,
+     "impr": 51,
      "pos": 6.1
     },
     {
      "q": "mini bernese mountain dog full grown",
      "clicks": 0,
-     "impr": 31,
+     "impr": 33,
      "pos": 9.3
+    },
+    {
+     "q": "mini bernese mountain dog size",
+     "clicks": 0,
+     "impr": 31,
+     "pos": 7.7
     },
     {
      "q": "small bernese mountain dog",
      "clicks": 0,
      "impr": 26,
-     "pos": 14.1
+     "pos": 12.3
     }
    ]
   },
   {
-   "page": "https://www.bernalierpups.com/guide/bernalier-small-bernese-mountain-dog/",
+   "page": "https://www.bernalierpups.com/guide/bernalier-toy-bernese-mountain-dog/",
    "queries": [
     {
-     "q": "bernalier",
-     "clicks": 1,
-     "impr": 35,
-     "pos": 13.3
-    },
-    {
-     "q": "bernalier puppies",
+     "q": "toy bernese mountain dog",
      "clicks": 0,
-     "impr": 25,
-     "pos": 14
-    },
-    {
-     "q": "bernalier dog",
-     "clicks": 0,
-     "impr": 14,
-     "pos": 11.2
-    },
-    {
-     "q": "mini bernese",
-     "clicks": 0,
-     "impr": 12,
-     "pos": 9.2
+     "impr": 32,
+     "pos": 7.9
     }
    ]
   },
@@ -72,7 +54,7 @@
      "q": "mini bernese mountain dog lifespan",
      "clicks": 0,
      "impr": 28,
-     "pos": 8.4
+     "pos": 10.4
     }
    ]
   },
@@ -83,24 +65,30 @@
      "q": "bernese mountain dog for sale memphis",
      "clicks": 0,
      "impr": 28,
-     "pos": 16.4
+     "pos": 17.3
     }
    ]
   },
   {
-   "page": "https://www.bernalierpups.com/guide/bernalier-toy-bernese-mountain-dog/",
+   "page": "https://www.bernalierpups.com/guide/bernalier-small-bernese-mountain-dog/",
    "queries": [
     {
-     "q": "toy bernese mountain dog",
+     "q": "bernalier puppies",
      "clicks": 0,
-     "impr": 24,
-     "pos": 7.1
+     "impr": 21,
+     "pos": 14.4
     },
     {
      "q": "bernalier",
      "clicks": 0,
-     "impr": 21,
-     "pos": 6.1
+     "impr": 14,
+     "pos": 21.1
+    },
+    {
+     "q": "bernalier dog",
+     "clicks": 0,
+     "impr": 14,
+     "pos": 11
     }
    ]
   },
@@ -126,57 +114,61 @@
  "cannibalization": [
   {
    "query": "bernalier",
-   "impressions": 120,
+   "impressions": 75,
    "pages": [
     {
-     "page": "https://www.bernalierpups.com/guide/bernalier-mini-bernese-mountain-dog-full-grown-size/",
-     "impr": 47
+     "page": "https://www.bernalierpups.com/guide/bernalier-toy-bernese-mountain-dog/",
+     "impr": 27
     },
     {
+     "page": "https://www.bernalierpups.com/guide/bernalier-mini-bernese-mountain-dog-full-grown-size/",
+     "impr": 22
+    }
+   ]
+  },
+  {
+   "query": "bernalier puppies",
+   "impressions": 65,
+   "pages": [
+    {
      "page": "https://www.bernalierpups.com/guide/bernalier-small-bernese-mountain-dog/",
-     "impr": 35
+     "impr": 21
+    },
+    {
+     "page": "https://www.bernalierpups.com/guide/bernalier-teacup-bernese-mountain-dog/",
+     "impr": 17
     }
    ]
   },
   {
    "query": "bernalier dog",
-   "impressions": 34,
+   "impressions": 30,
    "pages": [
-    {
-     "page": "https://www.bernalierpups.com/guide/bernalier-mini-bernese-mountain-dog-full-grown-size/",
-     "impr": 16
-    },
     {
      "page": "https://www.bernalierpups.com/guide/bernalier-small-bernese-mountain-dog/",
      "impr": 14
-    }
-   ]
-  },
-  {
-   "query": "mini bernese",
-   "impressions": 19,
-   "pages": [
-    {
-     "page": "https://www.bernalierpups.com/guide/bernalier-small-bernese-mountain-dog/",
-     "impr": 12
     },
     {
      "page": "https://www.bernalierpups.com/guide/bernalier-mini-bernese-mountain-dog-full-grown-size/",
-     "impr": 7
+     "impr": 9
     }
    ]
   },
   {
    "query": "bernese cavalier mix",
-   "impressions": 10,
+   "impressions": 15,
    "pages": [
     {
      "page": "https://www.bernalierpups.com/guide/bernalier-small-bernese-mountain-dog/",
-     "impr": 5
+     "impr": 6
     },
     {
      "page": "https://www.bernalierpups.com/guide/bernalier-mini-bernese-mountain-dog-breeders/",
-     "impr": 3
+     "impr": 5
+    },
+    {
+     "page": "https://www.bernalierpups.com/guide/bernalier-toy-bernese-mountain-dog/",
+     "impr": 4
     }
    ]
   }
@@ -184,20 +176,20 @@
  "geo_demand": {},
  "expansion": {
   "enabled": true,
-  "pending_before": 10,
+  "pending_before": 12,
   "added": [
-   "Tallahassee, Florida",
-   "Naples, Florida",
-   "Fort Myers, Florida",
-   "Gainesville, Florida",
-   "Pensacola, Florida",
-   "Macon, Georgia",
-   "Alpharetta, Georgia",
-   "Worcester, Massachusetts",
-   "Marietta, Georgia",
-   "Springfield, Massachusetts"
+   "Tacoma, Washington",
+   "Bellevue, Washington",
+   "Vancouver, Washington",
+   "Fort Worth, Texas",
+   "El Paso, Texas",
+   "Arlington, Texas",
+   "Plano, Texas",
+   "Corpus Christi, Texas",
+   "Lubbock, Texas",
+   "Frisco, Texas"
   ],
-  "total_pages_in_map": 118,
+  "total_pages_in_map": 128,
   "cap": 250
  }
 }
